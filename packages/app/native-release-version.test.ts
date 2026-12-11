@@ -29,6 +29,14 @@ describe("native release version", () => {
     );
   });
 
+  it("supports custom prerelease labels using the core semver version", () => {
+    expect(getNativeReleaseVersion("0.20.3-LZ")).toEqual({
+      appVersion: "0.20.3",
+      androidVersionCode: 20003,
+      iosBuildNumber: "20003999",
+    });
+  });
+
   it("derives one F-Droid version code per published ABI", () => {
     expect(FDROID_ABI_VERSION_CODE_SUFFIXES).toEqual({
       "armeabi-v7a": 1,

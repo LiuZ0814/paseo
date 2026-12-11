@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const builtinPlugins = [
+  "antigravity-desktop-provider",
   "antigravity-provider",
   "claude-usage-source",
   "cloudflared-tunnel",
